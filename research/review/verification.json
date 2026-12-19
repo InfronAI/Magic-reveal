@@ -1,0 +1,243 @@
+{
+ "video": {
+  "width": 1920,
+  "height": 1080,
+  "duration": "779.200000",
+  "nb_frames": "23376",
+  "r_frame_rate": "30/1",
+  "codec_name": "h264"
+ },
+ "audio": {
+  "duration": "779.200000",
+  "codec_name": "aac",
+  "sample_rate": "48000",
+  "channels": 2
+ },
+ "chapters": 20,
+ "live_correlations": {
+  "min": 0.9743247032165527,
+  "median": 0.99989914894104,
+  "max": 0.9999422430992126
+ },
+ "weakest_frame": 1687,
+ "wave": {
+  "original": [
+   0,
+   0.99975
+  ],
+  "ask": [
+   0,
+   0.99999
+  ],
+  "sleeve": [
+   0,
+   0.99999
+  ],
+  "call": [
+   0,
+   0.99998
+  ],
+  "real1": [
+   0,
+   0.9999
+  ],
+  "paper": [
+   0,
+   0.99999
+  ],
+  "workshop": [
+   0,
+   0.99999
+  ],
+  "side": [
+   0,
+   0.99999
+  ],
+  "dinner": [
+   0,
+   0.99995
+  ],
+  "stage": [
+   0,
+   0.99989
+  ],
+  "rests": [
+   0,
+   0.99999
+  ],
+  "rounds": [
+   0,
+   0.99999
+  ],
+  "twocalls": [
+   0,
+   0.99999
+  ],
+  "realA": [
+   0,
+   0.99999
+  ],
+  "real3": [
+   0,
+   0.99999
+  ],
+  "answer": [
+   0,
+   0.99999
+  ],
+  "flow": [
+   0,
+   0.99999
+  ],
+  "triple": [
+   0,
+   0.99999
+  ],
+  "topup": [
+   0,
+   0.99999
+  ],
+  "contrast": [
+   0,
+   0.99998
+  ],
+  "again": [
+   0,
+   0.99999
+  ],
+  "preload": [
+   0,
+   0.99999
+  ],
+  "knuckle": [
+   0,
+   0.99999
+  ],
+  "control": [
+   0,
+   0.99999
+  ],
+  "antique": [
+   0,
+   0.99999
+  ],
+  "vent": [
+   0,
+   0.99999
+  ],
+  "straw": [
+   0,
+   0.99999
+  ],
+  "lab": [
+   0,
+   0.99999
+  ],
+  "orang": [
+   0,
+   0.99999
+  ],
+  "maker": [
+   0,
+   0.99999
+  ],
+  "inlet": [
+   0,
+   0.99999
+  ],
+  "recipe": [
+   0,
+   0.99999
+  ],
+  "balloon": [
+   0,
+   0.99999
+  ],
+  "reserve": [
+   0,
+   0.99999
+  ],
+  "burst": [
+   0,
+   0.99999
+  ],
+  "slip": [
+   0,
+   0.99999
+  ],
+  "tilt": [
+   0,
+   0.99999
+  ],
+  "overlip": [
+   0,
+   0.99999
+  ],
+  "limit": [
+   0,
+   0.99999
+  ],
+  "gao": [
+   0,
+   0.99999
+  ],
+  "pearl": [
+   0,
+   0.99999
+  ],
+  "gap": [
+   0,
+   0.99999
+  ],
+  "zip": [
+   0,
+   0.99999
+  ],
+  "strip": [
+   0,
+   0.99999
+  ],
+  "wire": [
+   0,
+   0.99999
+  ],
+  "hand": [
+   0,
+   0.99999
+  ],
+  "reflection": [
+   0,
+   1.0
+  ],
+  "resolve": [
+   0,
+   0.99999
+  ],
+  "truth": [
+   0,
+   0.99999
+  ],
+  "end": [
+   0,
+   0.99999
+  ],
+  "revealask": [
+   0,
+   0.99986
+  ],
+  "credits": [
+   0,
+   0.99999
+  ]
+ },
+ "audio_full": {
+  "duration": 779.2,
+  "tested_intervals": 780,
+  "minimum_correlation": 0.9976325289334259,
+  "weakest_second": 202,
+  "median_correlation": 0.9999900369766284,
+  "largest_offset_in_segment_samples": 0
+ },
+ "nonchronological_subtitles": [],
+ "subtitle_count": 330
+}

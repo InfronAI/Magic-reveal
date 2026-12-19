@@ -1,0 +1,30 @@
+from plates import *
+files['qq']=Path('research/clips/b08476xveyi.mp4')
+files['lu4']=Path('research/clips/lu4support.mp4')
+for k,vid in [('par','BV14s9eBkET9'),('soph','BV1P6pJzMEo7')]:
+ files[k]=next(Path('research/clips').glob(vid+'*.mp4'))
+db=json.loads((out/'enhanced.json').read_text())
+db['macao']=encode(cv2.imread('research/sources/Macau2020.jpeg'),98)
+db['macaoshow']=encode(cv2.imread('research/sources/c9e2ce4b8dc64c1a8a9e476042c6a632.jpeg'),97)
+def grab(n,tag,t,cen=None,row=(640,360),light=1):
+ db[n]=encode(crop_img(tag,t,row,cen,light),94)
+grab('room','lu2',605.88,None,(852,480))
+grab('roomtop','lu2',602.12,(411,288,261),(538,378))
+grab('roomrest','lu2',605.88,(421,287,257),(538,378))
+grab('roomold','a',210.7,(444,164,308),(538,378))
+grab('roomstage','lu2',469.86)
+grab('roomthink','lu5',165.45)
+grab('roomflash','lu4',1364.05)
+for name,t,xy,g in [('red',1720,(496,219,143),1),('tail',6168,(469,247,324),1.9),('hang',6197,(491,258,262),1.9)]:
+ grab('qq'+name,'qq',t/30,xy,(491,340),g)
+grab('paraway','par',508.73,(206,232,682))
+grab('parpour','par',630.08,(465,229,706))
+grab('parshow','par',682.15,(428,167,523))
+grab('sophneck','soph',448,(367,239,381))
+grab('sophwrap','soph',458,(502,224,426))
+grab('sophglass','soph',466.48,(547,181,581))
+grab('actorA','act',206.21)
+grab('actorB','act',223.46)
+(out/'enhanced.json').write_text(json.dumps(db,separators=(',',':')))
+sheet('newcheck', [('par',508.73,(206,232,682)),('par',630.08,(465,229,706)),('par',682.15,(428,167,523)),('soph',448,(367,239,381)),('soph',458,(502,224,426)),('soph',466.48,(547,181,581))],3,265,149)
+

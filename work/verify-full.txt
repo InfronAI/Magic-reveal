@@ -1,0 +1,19 @@
+deliverables/魔壶拆解_慢放与动手复现.mp4 checking...
+Timing, audio length, colorspace, chapter marks OK: 15515 frames, 14 chapters
+Full decode passed full Summary:
+
+  Integrated loudness:
+    I:         -17.5 LUFS
+    Threshold: -28.6 LUFS
+
+  Loudness range:
+    LRA:         7.5 LU
+    Threshold: -38.6 LUFS
+    LRA low:   -23.9 LUFS
+    LRA high:  -16.4 LUFS
+
+  True peak:
+    Peak:       -1.2 dBFS
+[out#0/null @ 0xbf5458300] video:6424KiB audio:96969KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=15515 fps=439 q=-0.0 Lsize=N/A time=00:08:37.16 bitrate=N/A speed=14.6x elapsed=0:00:35.35    
+

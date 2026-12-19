@@ -1,0 +1,19 @@
+deliverables/魔壶拆解_原速图解版.mp4 checking...
+Timing, audio length, colorspace, chapter marks OK: 6866 frames, 7 chapters
+Full decode passed live Summary:
+
+  Integrated loudness:
+    I:         -19.4 LUFS
+    Threshold: -30.8 LUFS
+
+  Loudness range:
+    LRA:         9.8 LU
+    Threshold: -40.8 LUFS
+    LRA low:   -26.3 LUFS
+    LRA high:  -16.5 LUFS
+
+  True peak:
+    Peak:       -1.1 dBFS
+[out#0/null @ 0xb3cc0c840] video:2843KiB audio:42912KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 6866 fps=374 q=-0.0 Lsize=N/A time=00:03:48.86 bitrate=N/A speed=12.5x elapsed=0:00:18.38    
+

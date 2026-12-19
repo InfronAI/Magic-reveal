@@ -1,0 +1,49 @@
+<details class="inset" id="widths">
+<summary>把瓶子和杯子一起量，薄外套装得下八份吗？</summary>
+<p>先拿掉“八杯共 640 毫升”的假设。只检验一个说法，假如八种饮料的全部液体都预先藏在玻璃瓶外一圈，既不借用瓶内空间，也没有中途补充，脱去白套以后，玻璃瓶看起来应该细多少？</p>
+<div class="scalerow">
+<figure class="ruler1">
+<div class="fromvideo">
+<img data-img="vboth" alt="原片01:05.80对应工作室画面，同一视角的白瓶和两杯饮料" loading="lazy">
+<svg viewBox="0 0 210 280" aria-hidden="true">
+<g class="distance"><path d="M36 164H90M36 160v8M90 160v8 M28 31L18 185M24 31h8M14 185h8"/></g>
+<g class="cupref"><path d="M125 70h25v38h-25zM114 220h25v38h-25z"/></g>
+<g class="readout"><text x="64" y="180">54</text><text x="13" y="66">154</text><text x="137" y="121">25 × 38</text><text x="168" y="241">25 × 38</text></g>
+</svg></div>
+<figcaption><b>01:09.15　同一帧里对照</b><br>相当于原片 01:05.80。黄色标线是瓶身的近似尺寸，绿色方框是用来做计算的一小段圆柱的正面投影。</figcaption></figure>
+<figure>
+<div class="fromvideo"><img data-img="von" alt="拆套前的白瓶轮廓与横纵参考线" loading="lazy">
+<svg viewBox="0 0 120 200" aria-hidden="true"><g class="distance"><path d="M34 103H88M34 99v8M88 99v8 M24 22L23 174M21 22h6M20 174h6"/></g><g class="readout"><text x="61" y="115">54</text><text x="13" y="65">152</text></g></svg>
+</div><figcaption><b>00:26.53　白瓶</b><br>灌入橙汁前，轴长约 152，瓶身宽约 54。宽约为高的 35%。</figcaption></figure>
+<figure>
+<div class="fromvideo"><img data-img="voff" alt="撕开后的透明瓶与横纵参考线" loading="lazy">
+<svg viewBox="0 0 120 200" aria-hidden="true"><g class="distance"><path d="M35 96L86 101M35 92v8M86 97v8 M28 24L14 168M25 24h6M11 168h6"/></g><g class="readout"><text x="61" y="111">51</text><text x="14" y="62">144</text></g></svg>
+</div><figcaption><b>03:38.89　透明瓶</b><br>提亮后，轴长约 144，瓶身宽约 51。宽也约为高的 35%。底沿有遮挡，读数只能取近似值。</figcaption></figure>
+</div>
+<div class="rulerctrl"><label><input type="checkbox" id="showMeasures" checked> 显示参考线</label><span>时间和像素数按 852 × 480 的<a href="https://www.bilibili.com/video/BV1Y4411z7wW/?t=69" rel="noopener noreferrer" target="_blank">工作室版</a>标注，图像已等比例放大。</span></div>
+<p>红杯可见的液柱约有 40 像素高，靠下的宽度约 27 像素。杯子上宽下窄，手挡住了一侧。为了看数量级，试把<strong>一份</strong>缩成直径 25、高 38 的小圆柱。这个小圆柱只代表一份假设的水量。没有把八个杯子都当成装满，也没有逐杯测出内部尺寸。</p>
+<div class="caliber">
+<div class="cvary">
+<h3>如果全部由外层供应</h3>
+<label for="nservings">预存的份数 <output id="servingsLabel">8 份</output></label><input id="nservings" type="range" min="1" max="8" step="1" value="8">
+<label for="testwidth">每份直径 <output id="testwidthLabel">25 px</output></label><input id="testwidth" type="range" min="12" max="32" step="1" value="25">
+<label for="testheight">每份高度 <output id="testheightLabel">38 px</output></label><input id="testheight" type="range" min="18" max="54" step="1" value="38">
+<div class="presets"><button data-serve="2,25,38">只算两份</button><button data-serve="8,20,30">八份减量</button><button data-serve="8,25,38">恢复算例</button></div>
+</div>
+<div class="ringcmp">
+<svg role="img" viewBox="0 0 336 214" aria-label="假设液体全部储存在瓶外一圈，所需的横截面积和留下的内瓶直径">
+<g fill="none" stroke="#849b9d" stroke-width="1"><path d="M34 28V12H205V28M119.5 12v12"/><path d="M204 111L233 78h88M178 159L232 171h89" opacity=".4"/></g>
+<g text-anchor="middle" font-size="13" fill="#c8dcdb"><text x="119.5" y="10">外径 54</text></g>
+<circle cx="119.5" cy="115" r="85.5" fill="#fed076"/>
+<circle id="innerglass" cx="119.5" cy="115" r="65" fill="#122531" stroke="none"/>
+<path id="glassdiam" stroke="#7bdace" stroke-width="1.5" stroke-dasharray="4 3" d="M55 115h129"/>
+<g text-anchor="middle"><text id="innernum" x="119.5" y="108" fill="#8eeade" font-size="19" font-weight="600">41</text></g>
+<text x="233" y="71" font-size="13" fill="#fed076">储液占比</text><text x="233" y="105" id="vfrac" fill="#fed076" font-size="22" font-weight="650">42%</text>
+<text x="233" y="163" font-size="13" fill="#8eeade">内瓶直径比</text><text x="233" y="194" id="dfrac" fill="#8eeade" font-size="22" font-weight="650">76%</text>
+</svg>
+<p id="sizeResult" aria-live="polite"></p></div>
+</div>
+<p><strong>把默认的八份全放在外面，里面的瓶身只能留约四分之三的宽度。</strong>把两个瓶子按相同高度比较，实际画面里的宽高比例非常接近。只靠贴着玻璃的一层薄套装足这八份，很难同时符合这两点。如果只让外层供应很少一部分，尺寸差就可能小到分辨不出来。</p>
+<p>这里把两只瓶子近似成同高、同轴的直圆柱，全部夹层都能装液体，瓶肩、管路和材料厚度都不计。杯与瓶按相同景深比例估算。真实的远近、倾角、手的遮挡、镜头畸变、杯壁厚度、瓶底是否加高和外套能否变形，都会影响结果。<strong>这个比较无法证明真实容量、玻璃瓶是否为同一只，或液体具体藏在哪里。</strong></p>
+<p class="formulaline">设一份的直径为 d、高度为 h、份数为 n。体积占比 q = n × (d ÷ 54)² × (h ÷ 154)。内瓶与外瓶的直径比最大为 √(1 − q)。长度取自同一画面，单位相消。若不允许假设杯内实心圆柱大小及相同远近，就不要把模型结果用作实测数据。</p>
+</details>

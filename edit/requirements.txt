@@ -1,0 +1,7 @@
+numpy==2.4.6
+opencv-python-headless==5.1.0.95
+scipy==1.17.1
+soundfile==0.14.0
+skia-python==144.1
+pyloudnorm==0.2.0
+edge-tts==7.4.2
